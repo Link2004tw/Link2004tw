@@ -1,135 +1,51 @@
-# Hi, I'm Link 👋
+<img src="banner.png" width="100%" alt="Fady Joseph Sidhom — AI Engineer // Software // Security" />
 
-> Building things that blend systems, software, AI, and emotion.
+# Hi, I'm Fady Joseph Sidhom 👋
 
-I love creating projects that feel meaningful — from low-level embedded systems to expressive web apps and AI-powered experiences. Most of my work lives somewhere between engineering, creativity, and experimentation.
+> Building things that blend systems, software, AI — and breaking them on purpose.
 
----
+Computer engineering student at Ain Shams University (class of 2027). I like
+understanding how systems work from the inside, then breaking, fixing, and
+rebuilding them better. I build across three overlapping worlds:
 
-# 🚀 What I Work With
+## 🤖 AI & LLM Engineering
+LangChain · RAG & Graph RAG · AI agents & tool calling · MCP · prompt engineering · ChromaDB · Neo4j · local LLMs (Ollama)
 
-## 💻 Software & Web
+## 🛡️ Cybersecurity
+Red-team learning journey (public) · TryHackMe · Hack The Box · ethical hacking · network security · Linux
 
-* TypeScript / JavaScript
-* Next.js
-* React
-* Node.js
-* REST APIs
-* API security & sanitization
-* Real-time experiences
-* Full-stack web applications
-
-## 🤖 AI & Local Models
-
-* Local LLM workflows
-* Whisper / Faster-Whisper
-* AI note-taking systems
-* Retrieval & memory systems
-* Experimental AI UX
-* Offline AI tooling
-
-## ⚡ Embedded & Systems
-
-* FreeRTOS
-* Tiva C Series (TM4C123GH6PM)
-* Keil uVision
-* TivaWare
-* GPIO / peripherals
-* Scheduling & concurrency
-* Virtualization concepts
-* Computer architecture
-
-## 🛠 Dev & Tooling
-
-* Git & GitHub workflows
-* Automation hooks
-* CLI tooling
-* Linux environments
-* Developer productivity systems
-* Obsidian workflows
+## 💻 Full-Stack & Systems
+Next.js · React · Node.js · FastAPI · Laravel · PostgreSQL · GraphQL · C/C++ · FreeRTOS · ESP32 · TM4C
 
 ---
 
-# 🌱 Current Interests
+## 🔦 Featured projects
 
-* Human-centered AI products
-* Building emotionally meaningful software
-* Local-first AI systems
-* Embedded systems architecture
-* Developer tools & automation
-* Beautiful product experiences
-* Knowledge systems & digital memory
+- **[parallel-histogram-equalization](https://github.com/Link2004tw/parallel-histogram-equalization)** — histogram equalization in serial, OpenMP, and MPI, benchmarked honestly (including where parallelism *doesn't* pay)
+- **[esp32-epaper-display-reader](https://github.com/Link2004tw/esp32-epaper-display-reader)** — a pocket DIY e-reader: LittleFS book storage, WiFi upload interface, bookmarks that survive power cycles
+- **[freertos-parking-system](https://github.com/Link2004tw/freertos-parking-system)** — a parking garage on a microcontroller: semaphores as the free-spot count, a mutex-guarded gate state machine
+- **[red-team-journey](https://github.com/Link2004tw/red-team-journey)** — my public red-team roadmap: web hacking → networks & AD → cloud attacks, with labs and writeups as I go
 
----
-
-# 🧠 Philosophy
-
-I like software that feels alive.
-
-Not just technically impressive — but intentional, expressive, and personal.
-
-Whether it's a tiny embedded project or a full-stack application, I care about:
-
-* clarity
-* emotional impact
-* good engineering
-* thoughtful UX
-* systems that genuinely help people
+📚 Full write-ups live on my portfolio: **[fadysidhom.vercel.app](https://fadysidhom.vercel.app)**
 
 ---
 
-# 🔬 Projects I Enjoy Building
+## 🧠 Philosophy
 
-* AI-assisted journaling & memory systems
-* Relationship & storytelling platforms
-* Meeting transcription pipelines
-* Embedded systems projects with RTOS
-* Experimental web experiences
-* Automation tools for developers
-* Hybrid AI + human creativity tools
+I like software that feels alive — not just technically impressive, but
+intentional and understood. I'd rather build the neural network from scratch
+once, cut a broken feature instead of shipping it, and measure the crossover
+point than trust a benchmark that flatters the answer.
 
 ---
 
-# 📚 Always Learning
+## 🌐 Find me
 
-Right now I'm diving deeper into:
+[![Portfolio](https://img.shields.io/badge/portfolio-fadysidhom.vercel.app-7C5CFF?style=for-the-badge&labelColor=0B0F1E)](https://fadysidhom.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-fady--joseph-0A66C2?style=for-the-badge&labelColor=0B0F1E)](https://www.linkedin.com/in/fady-joseph-6613b7216/)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-linktw626-3B82F6?style=for-the-badge&labelColor=0B0F1E)](https://tryhackme.com/p/linktw626)
+[![Hack The Box](https://img.shields.io/badge/Hack_The_Box-profile-9FEF00?style=for-the-badge&labelColor=0B0F1E)](https://profile.hackthebox.com/profile/01a2c24c-6dc0-7f85-9128-d15ec4eb772d)
 
-* Operating systems concepts
-* Scheduling & virtualization
-* AI infrastructure
-* Systems programming
-* Scalable web architecture
-* Real-time systems
-* Human-computer interaction
-
----
-
-# ⚙️ Favorite Stack
-
-```txt
-Frontend   → Next.js + React + TypeScript
-Backend    → Node.js APIs + fastify
-AI         → Local LLMs + Ollama
-Embedded   → FreeRTOS + TivaWare + stm32 + esp32
-Tools      → GitHub + Linux + Obsidian
-```
-
----
-
-# 📌 Fun Fact
-
-I enjoy building products that feel emotionally memorable — not just functional.
-
----
-
-# 🤝 Connect
-
-If you're into:
-
-* AI systems
-* embedded engineering
-* creative developer tools
-* thoughtful product design
-* weird experimental ideas
-
-we'll probably get along.
+<a href="https://github.com/anuraghazra/github-readme-stats">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Link2004tw&layout=compact&hide_border=true&bg_color=0B0F1E&title_color=7C5CFF&text_color=9CA3AF&langs_count=8" alt="Top languages" />
+</a>
